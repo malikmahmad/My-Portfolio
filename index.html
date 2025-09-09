@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Ahmad - Frontend Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;600&display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { outfit: ['Outfit', 'sans-serif'] }
+                }
+            }
+        };
+    </script>
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .animated-bg {
+            background: linear-gradient(-45deg, #1e3a8a, #3b82f6, #06b6d4, #9333ea);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+
+<body class="text-white animated-bg">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 w-full glass-card z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto flex justify-between items-center px-6 py-3">
+            <h1 class="text-xl font-bold">Muhammad Ahmad</h1>
+            <nav class="space-x-6 font-medium">
+                <a href="#about" class="hover:text-yellow-300 transition">About</a>
+                <a href="#skills" class="hover:text-yellow-300 transition">Skills</a>
+                <a href="#projects" class="hover:text-yellow-300 transition">Projects</a>
+                <a href="#certificates" class="hover:text-yellow-300 transition">Certificates</a>
+                <a href="#contact" class="hover:text-yellow-300 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="h-screen flex flex-col justify-center items-center text-center relative overflow-hidden">
+        <div
+            class="w-40 h-40 md:w-56 md:h-56 rounded-full overflow-hidden border-4 border-white shadow-2xl transform hover:scale-105 hover:rotate-3 transition duration-500">
+            <img src="images/ahmad.jpeg" alt="Muhammad Ahmad" class="w-full h-full object-cover" />
+        </div>
+        <h2 class="text-4xl md:text-6xl font-bold mt-6 drop-shadow-lg">
+            Hi, I'm <span class="text-yellow-300">Muhammad Ahmad</span>
+        </h2>
+        <p class="text-xl md:text-2xl text-gray-200 mt-2">
+            🚀 Frontend Developer | 💡 Tech Enthusiast | 🎯 Lifelong Learner
+        </p>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 px-6 max-w-5xl mx-auto text-center">
+        <h3 class="text-3xl font-bold mb-6">About Me</h3>
+        <p class="text-lg text-gray-200 leading-relaxed">
+            Hi, I’m <span class="text-yellow-300 font-semibold">Muhammad Ahmad</span>, a passionate
+            <span class="text-yellow-300 font-semibold">Frontend Developer</span> who loves turning
+            ideas into reality through clean code and creative design. ✨
+            <br><br>
+            I specialize in <span class="text-yellow-300">HTML, CSS, JavaScript, and Bootstrap</span>
+            to craft websites that are not only responsive but also deliver an engaging user experience.
+            <br><br>
+            Always eager to explore new technologies, I’m on a continuous journey of learning
+            and growing in the field of web development. 🚀
+        </p>
+    </section>
+
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 px-6 max-w-5xl mx-auto text-center">
+        <h3 class="text-3xl font-bold mb-10">Skills</h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">HTML5</div>
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">CSS3</div>
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">JavaScript</div>
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">Bootstrap</div>
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">Git & GitHub</div>
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">Responsive Design</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 px-6 max-w-5xl mx-auto">
+        <h3 class="text-3xl font-bold mb-10 text-center">Projects</h3>
+        <div class="grid gap-8 md:grid-cols-2">
+
+            <!-- iCoder -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">iCoderBootstrap</h4>
+                <p class="text-gray-200 mb-2">A responsive blog template built with Bootstrap.</p>
+                <button onclick="openModal('project1')" class="text-yellow-300 hover:underline">View Project →</button>
+            </div>
+
+            <!-- Weather App -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Weather Forecast App</h4>
+                <p class="text-gray-200 mb-2">Live weather updates for any city, built with HTML, CSS & JS.</p>
+                <button onclick="openModal('project2')" class="text-yellow-300 hover:underline">View Project →</button>
+            </div>
+
+            <!-- XO Game -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">XO Game</h4>
+                <p class="text-gray-200 mb-2">A fun Tic-Tac-Toe game made with HTML, CSS & JS.</p>
+                <button onclick="openModal('project3')" class="text-yellow-300 hover:underline">Play Now →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="py-20 px-6 max-w-5xl mx-auto text-center">
+        <h3 class="text-3xl font-bold mb-10">Certificates</h3>
+        <div class="grid gap-6 md:grid-cols-2">
+
+            <!-- Generative AI -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Introduction to Generative AI</h4>
+                <button onclick="openModal('cert1')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- CSS3 -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Introduction to CSS3</h4>
+                <button onclick="openModal('cert2')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- HTML -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Introduction to HTML 5</h4>
+                <button onclick="openModal('cert3')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- IBCI -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Microsoft Certifications</h4>
+                <button onclick="openModal('cert4')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- AiSkill -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Ai Skill Fest</h4>
+                <button onclick="openModal('cert5')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Unlocking LinkedIn</h4>
+                <button onclick="openModal('cert6')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- BootCamp -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">DomainX BootCamp 2025</h4>
+                <button onclick="openModal('cert7')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+            <!-- GitHub -->
+            <div class="glass-card p-5 rounded-xl shadow-lg hover:scale-105 transition">
+                <h4 class="text-xl font-bold mb-2">Git & GitHub</h4>
+                <button onclick="openModal('cert8')" class="text-yellow-300 hover:underline">View Certificate →</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================== CERTIFICATE MODALS ================== -->
+
+    <!-- Generative AI (Image) -->
+    <div id="cert1" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-3xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Introduction to Generative AI</h2>
+            <img src="images/GenerativeAi.png" alt="Generative AI Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert1')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- CSS3 (Image) -->
+    <div id="cert2" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-3xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Introduction to CSS3</h2>
+            <img src="images/CSS3.png" alt="CSS3 Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert2')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- HTML (Image) -->
+    <div id="cert3" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-3xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Introduction to HTML 5</h2>
+            <img src="images/HTML.png" alt="HTML Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert3')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- IBCI (Image) -->
+    <div id="cert4" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-2xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Microsoft Certifications</h2>
+            <img src="images/IBCI.jpeg" alt="IBCI Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert4')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- AiSkill (Image) -->
+    <div id="cert5" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-2xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Ai Skill Fest</h2>
+            <img src="images/AiSkill.jpeg" alt="AiSkill Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert5')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- LinkedIn (Image) -->
+    <div id="cert6" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-2xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Unlocking LinkedIn</h2>
+            <img src="images/LinkedIn.jpeg" alt="LinkedIn Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert6')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- BootCamp (Image) -->
+    <div id="cert7" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-2xl w-full">
+            <h2 class="text-2xl font-bold mb-4">DomainX BootCamp 2025</h2>
+            <img src="images/BootCamp.jpeg" alt="BootCamp Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert7')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- GitHub (Image) -->
+    <div id="cert8" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-2xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Git & GitHub</h2>
+            <img src="images/GitHub.jpg" alt="GitHub Certificate" class="w-full rounded-lg shadow-xl" />
+            <button onclick="closeModal('cert8')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6 max-w-3xl mx-auto text-center">
+        <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+        <p class="mb-4 text-gray-200">Let's connect professionally!</p>
+        <div class="flex justify-center gap-6">
+            <a href="https://www.linkedin.com/in/muhammad-ahmad-788b62338" target="_blank"
+                class="text-yellow-300 hover:underline">LinkedIn</a>
+            <a href="mailto:mahmad937ak@gmail.com" class="text-yellow-300 hover:underline">Email</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 glass-card">
+        <p class="text-sm text-gray-200">&copy; 2025 Muhammad Ahmad. All rights reserved.</p>
+    </footer>
+
+    <!-- ================== MODALS ================== -->
+
+    <!-- Project Modals -->
+    <div id="project1" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-3xl w-full">
+            <h2 class="text-2xl font-bold mb-4">iCoderBootstrap</h2>
+            <iframe src="https://m-ahmad-11.github.io/iCoderBootstrap/"
+                class="w-full h-[400px] rounded-lg shadow-xl border"></iframe>
+            <button onclick="closeModal('project1')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <div id="project2" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-3xl w-full">
+            <h2 class="text-2xl font-bold mb-4">Weather Forecast App</h2>
+            <iframe src="https://muhammad-ahmad79.github.io/Weather/"
+                class="w-full h-[400px] rounded-lg shadow-xl border"></iframe>
+            <button onclick="closeModal('project2')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <div id="project3" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center z-50">
+        <div class="bg-white text-black rounded-xl p-6 max-w-3xl w-full">
+            <h2 class="text-2xl font-bold mb-4">XO Game</h2>
+            <iframe src="https://m-ahmad-79.github.io/XO-Game/"
+                class="w-full h-[400px] rounded-lg shadow-xl border"></iframe>
+            <button onclick="closeModal('project3')"
+                class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Back</button>
+        </div>
+    </div>
+
+    <!-- Modal Script -->
+    <script>
+        function openModal(id) {
+            document.getElementById(id).classList.remove("hidden");
+        }
+        function closeModal(id) {
+            document.getElementById(id).classList.add("hidden");
+        }
+    </script>
+
+</body>
+
+</html>
